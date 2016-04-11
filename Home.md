@@ -12,14 +12,14 @@ Welcome to the CM1202_project wiki!
 
 
 **Login**
-*Credential database?
-**Stretch goal
-*Differentiate between student and lecturer
+* Credential database?
+** Stretch goal
+* Differentiate between student and lecturer
 
 **Menu**
-*Begin lesson
-*Begin test
-*View results
+* Begin lesson
+* Begin test
+* View results
 
 **Lesson**
 *how many slides?
