@@ -22,20 +22,20 @@ Welcome to the CM1202_project wiki!
 * View results
 
 **Lesson**
-*how many slides?
+* how many slides?
 
 **Test**
-*How many questions
-*End of test scenario
+* How many questions
+* End of test scenario
 
 **View results**
-*As student
-*As lecturer
+* As student
+* As lecturer
 
 **Lesson content**
-*deconstruct topic...
+* deconstruct topic...
 
 **Test content**
-*deconstruct topic
+* deconstruct topic
 
 Consistent look and feel
