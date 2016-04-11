@@ -6,8 +6,9 @@ Welcome to the CM1202_project wiki!
     - updated gantt chart (ollie)
 
 **Each person:**
-    - System module
-    - Test case for developed module
+* System module
+* Test case for developed module
+* Consistent look and feel of system
 
 
 
@@ -35,5 +36,3 @@ Welcome to the CM1202_project wiki!
 **View results**
 * As student
 * As lecturer
-
-Consistent look and feel
