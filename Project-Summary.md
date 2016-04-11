@@ -36,3 +36,18 @@ Welcome to the CM1202_project wiki!
 **View results**
 * As student
 * As lecturer
+
+## Prototype Demo - 13:10 in lab
+Set up on a computer and the marker will go round to each group
+
+* Mainly demonstrating functionality
+
+* Each team member will be required to demonstrate their section of code.
+** Talk in pair if collaborated on section
+
+**Order of Demo**
+* Take test before viewing results
+* View result as student
+* back to main menu
+* back to sign in menu
+* view results as lecturer
