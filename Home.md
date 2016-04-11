@@ -1,0 +1,41 @@
+Welcome to the CM1202_project wiki!
+
+## Deliverables for Friday:
+
+**Prereq:**
+    - updated gantt chart (ollie)
+
+**Each person:**
+    - System module
+    - Test case for developed module
+
+
+
+**Login**
+*Credential database?
+**Stretch goal
+*Differentiate between student and lecturer
+
+**Menu**
+*Begin lesson
+*Begin test
+*View results
+
+**Lesson**
+*how many slides?
+
+**Test**
+*How many questions
+*End of test scenario
+
+**View results**
+*As student
+*As lecturer
+
+**Lesson content**
+*deconstruct topic...
+
+**Test content**
+*deconstruct topic
+
+Consistent look and feel
