@@ -23,19 +23,17 @@ Welcome to the CM1202_project wiki!
 
 **Lesson**
 * how many slides?
+* Lesson content:
+** deconstruct topic (find resource)
 
 **Test**
 * How many questions
 * End of test scenario
+* Test content:
+** deconstruct topic (find resource)
 
 **View results**
 * As student
 * As lecturer
-
-**Lesson content**
-* deconstruct topic...
-
-**Test content**
-* deconstruct topic
 
 Consistent look and feel
