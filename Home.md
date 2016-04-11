@@ -3,7 +3,7 @@ Welcome to the CM1202_project wiki!
 ## Deliverables for Friday:
 
 **Prereq:**
-    - updated gantt chart (ollie)
+* updated gantt chart (ollie)
 
 **Each person:**
 * System module
